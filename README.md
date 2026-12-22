@@ -43,7 +43,7 @@
 
 医疗影像识别与三维可视化：VTK / Flask / Three.js 构建斑块三维辅助诊断界面。
 
-#### 🐾 STM32 智能桌面宠物
+#### 🐾 [STM32 智能桌面宠物](https://github.com/paojiao29-lab/stm32-desk-pet)
 
 本地语音交互 + ESP-01 经 Wi-Fi 接入 MQTT + 大模型动作标签 + 状态回传，整机闭环已实物验证。
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/81246bf0-4911-430b-b71e-55a5d0c8b739" width="860" alt="Pixel art train passing over a river bridge">
+  <img src="https://github.com/user-attachments/assets/5ae67440-3cd6-4183-b803-693dc42c71ec" width="860" alt="Pixel art banner">
 </p>
 
 <h1 align="center">Hi, I'm baocaii 👋</h1>
